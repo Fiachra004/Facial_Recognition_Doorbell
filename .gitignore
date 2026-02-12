@@ -1,0 +1,8 @@
+/.venv
+/venv
+**/__pycache__
+/backend/dataset
+/backend/instance
+/backend/recordings
+/frontend/dist
+/frontend/node_modules
